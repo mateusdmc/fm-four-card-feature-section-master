@@ -169,11 +169,17 @@
   }
 }
 @layer utilities {
+  .static {
+    position: static;
+  }
   .col-start-1 {
     grid-column-start: 1;
   }
   .mb-\[60px\] {
     margin-bottom: 60px;
+  }
+  .contents {
+    display: contents;
   }
   .flex {
     display: flex;
